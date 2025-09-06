@@ -1,0 +1,63 @@
+{
+  "welcome": {
+    "title": "ወደ SomChat እንኳን ደህና መጡ",
+    "subtitle": "ለሚገርም ውይይቶች የእርስዎ AI ጓደኛ",
+    "getStarted": "ጀምር",
+    "chooseLanguage": "ቋንቋ ይምረጡ"
+  },
+  "language": {
+    "english": "እንግሊዝኛ",
+    "somali": "ሶማሊኛ",
+    "amharic": "አማርኛ"
+  },
+  "persona": {
+    "selectPersona": "የእርስዎን ጓደኛ ይምረጡ",
+    "customizePersona": "የእርስዎን ጓደኛ ያስተካክሉ",
+    "name": "ስም",
+    "role": "ሚና",
+    "tone": "ባህሪ",
+    "explicitness": "የግንኙነት ደረጃ",
+    "language": "ቋንቋ",
+    "girlfriend": "የጋብቻ ጓደኛ",
+    "boyfriend": "የጋብቻ ጓደኛ",
+    "warm": "ሞቅ ያለ እና ፍቅር የሞላበት",
+    "playful": "ተዋናይ እና አዝናኝ",
+    "romantic": "ርህራሄ እና ፍቅር የሞላበት",
+    "shy": "የሚያፍር እና ጣፋጭ",
+    "confident": "እምነት ያለው እና የሚስብ"
+  },
+  "chat": {
+    "typeMessage": "መልዕክትዎን ይተይቡ...",
+    "send": "ላክ",
+    "typing": "ተይባለሁ...",
+    "online": "ኦንላይን",
+    "offline": "ኦፍላይን"
+  },
+  "settings": {
+    "title": "ቅንብሮች",
+    "language": "ቋንቋ",
+    "explicitness": "የግንኙነት ደረጃ",
+    "voice": "ድምፅ",
+    "memory": "ማህደረ ትውስታ",
+    "privacy": "ግላዊነት",
+    "save": "ለውጦችን አስቀምጥ"
+  },
+  "safety": {
+    "ageVerification": "ዕድሜ ማረጋገጫ",
+    "contentWarning": "ይዘት ማስጠንቀቂያ",
+    "safeMode": "ደህንነት ሁነታ",
+    "moderationBlocked": "ይዘቱ ለደህንነት ተከልክሏል",
+    "alternatives": "እነዚህን ይሞክሩ:",
+    "reportContent": "ይዘት ሪፖርት ያድርጉ"
+  },
+  "common": {
+    "loading": "በመጫን ላይ...",
+    "error": "ስህተት",
+    "retry": "እንደገና ይሞክሩ",
+    "cancel": "ሰርዝ",
+    "confirm": "አረጋግጥ",
+    "back": "ተመለስ",
+    "next": "ቀጣይ",
+    "done": "ተጠናቋል"
+  }
+}

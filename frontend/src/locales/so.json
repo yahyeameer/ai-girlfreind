@@ -1,0 +1,63 @@
+{
+  "welcome": {
+    "title": "Ku soo dhawoow SomChat",
+    "subtitle": "AI-kaaga saaxiibka wixii hadal wanaagsan",
+    "getStarted": "Bilow",
+    "chooseLanguage": "Dooro Luqadda"
+  },
+  "language": {
+    "english": "Ingiriis",
+    "somali": "Soomaali",
+    "amharic": "Axmaari"
+  },
+  "persona": {
+    "selectPersona": "Dooro Saaxiibkaaga",
+    "customizePersona": "Qaabee Saaxiibkaaga",
+    "name": "Magaca",
+    "role": "Doorka",
+    "tone": "Dabeecada",
+    "explicitness": "Heerka Qoyska",
+    "language": "Luqadda",
+    "girlfriend": "Saaxiibad",
+    "boyfriend": "Saaxiib",
+    "warm": "Diiran & Jecel",
+    "playful": "Ciyaar & Madadaalo",
+    "romantic": "Jacayl & Xiiso",
+    "shy": "Qarsoon & Macaan",
+    "confident": "Kalsooni & Qurux"
+  },
+  "chat": {
+    "typeMessage": "Qor fariintaada...",
+    "send": "Dir",
+    "typing": "Qoraya...",
+    "online": "Online",
+    "offline": "Offline"
+  },
+  "settings": {
+    "title": "Dejinta",
+    "language": "Luqadda",
+    "explicitness": "Heerka Qoyska",
+    "voice": "Codka",
+    "memory": "Xusuusta",
+    "privacy": "Qarsoodiga",
+    "save": "Keydi Dejinta"
+  },
+  "safety": {
+    "ageVerification": "Xaqiijinta Da'da",
+    "contentWarning": "Digniin Waxyaabaha",
+    "safeMode": "Habka Amniga",
+    "moderationBlocked": "Waxyaabaha waa la joojiyay amniga",
+    "alternatives": "Tani ku day:",
+    "reportContent": "Warbixin Waxyaabaha"
+  },
+  "common": {
+    "loading": "Waa la soo dejiyaa...",
+    "error": "Qalad",
+    "retry": "Dib u day",
+    "cancel": "Jooji",
+    "confirm": "Xaqiiji",
+    "back": "Dib",
+    "next": "Xiga",
+    "done": "Dhammaaday"
+  }
+}

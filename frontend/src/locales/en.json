@@ -1,0 +1,63 @@
+{
+  "welcome": {
+    "title": "Welcome to SomChat",
+    "subtitle": "Your AI companion for meaningful conversations",
+    "getStarted": "Get Started",
+    "chooseLanguage": "Choose Language"
+  },
+  "language": {
+    "english": "English",
+    "somali": "Somali",
+    "amharic": "Amharic"
+  },
+  "persona": {
+    "selectPersona": "Choose Your Companion",
+    "customizePersona": "Customize Your Companion",
+    "name": "Name",
+    "role": "Role",
+    "tone": "Personality",
+    "explicitness": "Intimacy Level",
+    "language": "Language",
+    "girlfriend": "Girlfriend",
+    "boyfriend": "Boyfriend",
+    "warm": "Warm & Affectionate",
+    "playful": "Playful & Fun",
+    "romantic": "Romantic & Passionate",
+    "shy": "Shy & Sweet",
+    "confident": "Confident & Charming"
+  },
+  "chat": {
+    "typeMessage": "Type your message...",
+    "send": "Send",
+    "typing": "Typing...",
+    "online": "Online",
+    "offline": "Offline"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "explicitness": "Intimacy Level",
+    "voice": "Voice",
+    "memory": "Memory",
+    "privacy": "Privacy",
+    "save": "Save Changes"
+  },
+  "safety": {
+    "ageVerification": "Age Verification",
+    "contentWarning": "Content Warning",
+    "safeMode": "Safe Mode",
+    "moderationBlocked": "Content blocked for safety",
+    "alternatives": "Try these instead:",
+    "reportContent": "Report Content"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done"
+  }
+}
